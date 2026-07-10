@@ -1,0 +1,43 @@
+{
+  "chain": "ethereum",
+  "lending_protocol": "morpho_blue",
+  "market_id": "0xc54d7acf14de29e0e5527cabd7a576506870346a78a11a6762e2cca66322ec41",
+  "collateral_token": "wstETH",
+  "borrow_token": "WETH",
+  "require_wallet_only_collateral_asset_at_start": true,
+  "initial_supply_pct_of_available_collateral": "1.0",
+  "start_borrow_token_dust": "0.001",
+  "min_supply_amount": "0.001",
+  "min_borrow_amount": "0.0001",
+  "min_repay_amount": "0.0001",
+  "prevent_borrow_below_target": true,
+  "prevent_over_repay_above_target": true,
+  "force_action": "",
+  "health_factor": {
+    "lower_bound": "1.15",
+    "target": "1.23",
+    "upper_bound": "1.32",
+    "emergency_soft_stop": "1.12",
+    "emergency_hard_mode": "1.08",
+    "resume_threshold": "1.20"
+  },
+  "emergency_mode": {
+    "suspend_new_borrowing": true,
+    "prioritize_repay": true,
+    "repay_max_available_borrow_asset_when_hf_below_soft_stop": true,
+    "continue_repay_until_hf_above_resume_threshold_when_hf_below_hard_mode": true
+  },
+  "token_funding": [
+    {
+      "symbol": "wstETH",
+      "address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "amount": "5",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "ETH": 10,
+    "wstETH": 1,
+    "WETH": 1
+  }
+}

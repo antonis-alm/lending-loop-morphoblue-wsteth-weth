@@ -1,0 +1,10 @@
+[project]
+name = "lending_loop_morpho_blue_wst_e_t_h_w_e_t_h"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.20.0",
+]
+
+[tool.almanak.run]
+interval = 60
